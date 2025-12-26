@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B4BC1762-0228-4B22-AA6A-67426B1E13B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PocDriverNet.Core", "src\PocDriverNet.Core\PocDriverNet.Core.csproj", "{F8A93530-9898-459C-8F4C-E4319AF85165}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PocDriverNet.Infrastructure", "src\PocDriverNet.Infrastructure\PocDriverNet.Infrastructure.csproj", "{1D5F3DD1-DCCC-4A1A-885C-533E71A9EEFF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{4FF85638-5C92-4762-AE13-3395FDA478CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PocDriverNet.Tests", "tests\PocDriverNet.Tests\PocDriverNet.Tests.csproj", "{86AB4310-1DD0-44BB-9F43-AF563F0119A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PocDriverNet.API", "src\PocDriverNet.API\PocDriverNet.API.csproj", "{0B5CF54C-D69F-4F86-BDDC-BE8CE6738E35}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8A93530-9898-459C-8F4C-E4319AF85165}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8A93530-9898-459C-8F4C-E4319AF85165}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8A93530-9898-459C-8F4C-E4319AF85165}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8A93530-9898-459C-8F4C-E4319AF85165}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D5F3DD1-DCCC-4A1A-885C-533E71A9EEFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D5F3DD1-DCCC-4A1A-885C-533E71A9EEFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D5F3DD1-DCCC-4A1A-885C-533E71A9EEFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D5F3DD1-DCCC-4A1A-885C-533E71A9EEFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86AB4310-1DD0-44BB-9F43-AF563F0119A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86AB4310-1DD0-44BB-9F43-AF563F0119A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86AB4310-1DD0-44BB-9F43-AF563F0119A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86AB4310-1DD0-44BB-9F43-AF563F0119A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B5CF54C-D69F-4F86-BDDC-BE8CE6738E35}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B5CF54C-D69F-4F86-BDDC-BE8CE6738E35}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B5CF54C-D69F-4F86-BDDC-BE8CE6738E35}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B5CF54C-D69F-4F86-BDDC-BE8CE6738E35}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F8A93530-9898-459C-8F4C-E4319AF85165} = {B4BC1762-0228-4B22-AA6A-67426B1E13B7}
+		{1D5F3DD1-DCCC-4A1A-885C-533E71A9EEFF} = {B4BC1762-0228-4B22-AA6A-67426B1E13B7}
+		{86AB4310-1DD0-44BB-9F43-AF563F0119A9} = {4FF85638-5C92-4762-AE13-3395FDA478CB}
+		{0B5CF54C-D69F-4F86-BDDC-BE8CE6738E35} = {B4BC1762-0228-4B22-AA6A-67426B1E13B7}
+	EndGlobalSection
+EndGlobal
